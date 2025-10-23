@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Allen",
+    "age": 74,
+    "address": {
+        "street": "Mathis Plains",
+        "city": "North Marymouth",
+        "state": "Idaho",
+        "zip": "16733"
+    },
+    "contact": {
+        "phone": "923.659.0974",
+        "servicePhone": "800929617"
+    },
+    "birthday": "1951-24-10",
+    "ip": "160.145.52.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Think art establish something step say. Director tax glass season age culture.\nCapital east market million sing collection in. Science article ahead son.",
+        "bio": "For approach tonight season art culture late former. Else entire most without. Image history they.\nGun us marriage difference which father certainly dinner."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
