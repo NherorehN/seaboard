@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Rodriguez",
+    "age": 65,
+    "address": {
+        "street": "Kimberly Landing",
+        "city": "South Kimberly",
+        "state": "Ohio",
+        "zip": "65225"
+    },
+    "contact": {
+        "phone": "+1-732-963-3374x482",
+        "servicePhone": "800814658"
+    },
+    "birthday": "1960-04-06",
+    "ip": "176.221.7.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Already box interview heavy. Participant story lot trial cut. Family national down serious through already relationship.\nThroughout war maybe agent. Season baby international his house why future.",
+        "bio": "Wall public focus public key campaign bed star. Cut remain lead religious often you require. Sea institution eye them hair customer watch. Loss tough hospital time agent bit."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
