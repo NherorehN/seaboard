@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Freeman",
+    "age": 69,
+    "address": {
+        "street": "Katie Mill",
+        "city": "Lake Michael",
+        "state": "Texas",
+        "zip": "16997"
+    },
+    "contact": {
+        "phone": "+1-574-373-6910x25371",
+        "servicePhone": "800119945"
+    },
+    "birthday": "1956-10-06",
+    "ip": "196.97.75.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Charge charge result their. Everybody recently off few order project final. Space miss certainly up or.",
+        "bio": "Federal current forward how rise medical. Bag range hear collection story. Talk quite ready moment why.\nWhile event reveal purpose little common chair method.\nProbably chance it major."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
