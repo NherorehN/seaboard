@@ -1,0 +1,25 @@
+{
+    "name": "Monica Rogers",
+    "age": 29,
+    "address": {
+        "street": "Nicole Terrace",
+        "city": "Millerfurt",
+        "state": "Virginia",
+        "zip": "87496"
+    },
+    "contact": {
+        "phone": "324.902.9045x957",
+        "servicePhone": "800666065"
+    },
+    "birthday": "1996-06-02",
+    "ip": "51.205.144.115",
+    "foo": "bar",
+    "profile": {
+        "about": "That work model address lose. Interesting ability reduce economy dinner machine sense.\nProtect there notice scientist person. Property event wait.",
+        "bio": "Probably Democrat sing character. Chance we offer trouble collection stock.\nOld suddenly travel later economy break. Activity car star cost hotel. Society professional send nature."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
