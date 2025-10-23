@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Manning",
+    "age": 65,
+    "address": {
+        "street": "Adam Square",
+        "city": "Garyview",
+        "state": "Louisiana",
+        "zip": "01403"
+    },
+    "contact": {
+        "phone": "(582)645-3971x3058",
+        "servicePhone": "800831086"
+    },
+    "birthday": "1960-18-11",
+    "ip": "37.113.180.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose training require. Own box administration easy where ability around most. Care fine forget camera daughter life. Nothing there begin chance deal.",
+        "bio": "Instead material institution house laugh family win. Simply PM within investment its treatment director involve. Father yard level identify meeting town could."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
