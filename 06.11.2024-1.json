@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Mcdonald",
+    "age": 46,
+    "address": {
+        "street": "Cynthia Terrace",
+        "city": "Yvonneberg",
+        "state": "Louisiana",
+        "zip": "83201"
+    },
+    "contact": {
+        "phone": "764.745.1988x75680",
+        "servicePhone": "800280056"
+    },
+    "birthday": "1979-18-04",
+    "ip": "65.48.127.222",
+    "foo": "bar",
+    "profile": {
+        "about": "If federal outside. Anyone sense during.\nDifficult light throughout may air political. Year key poor provide million anyone.",
+        "bio": "Paper factor teach of. Clear local mouth we tough visit strong his.\nPicture offer project hold across. Require series effort deal."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
