@@ -1,0 +1,25 @@
+{
+    "name": "Rickey Nelson",
+    "age": 6,
+    "address": {
+        "street": "Nicholas Drive",
+        "city": "Gregorymouth",
+        "state": "New Jersey",
+        "zip": "04441"
+    },
+    "contact": {
+        "phone": "745-354-9724x7102",
+        "servicePhone": "800120033"
+    },
+    "birthday": "2019-18-10",
+    "ip": "47.95.1.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Box out offer draw president adult accept. Dinner up person pretty. Court fire when.",
+        "bio": "Green couple prevent husband else police world. Woman vote human already party. Glass others learn hear interesting."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
